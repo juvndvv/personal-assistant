@@ -6,7 +6,7 @@ COPY frontend/ ./
 RUN npm run build
 
 
-FROM composer:2.10.3 AS vendor
+FROM composer:2.11.3 AS vendor
 WORKDIR /app
 COPY backend/composer.json backend/composer.lock ./
 RUN composer install --no-dev --no-interaction --no-progress --no-scripts --no-autoloader --prefer-dist --ignore-platform-req='ext-*'
