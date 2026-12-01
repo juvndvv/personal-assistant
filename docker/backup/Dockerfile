@@ -1,4 +1,4 @@
-FROM postgres:18.6-alpine
+FROM postgres:18.7-alpine
 
 ARG TARGETARCH
 ARG AGE_VERSION=1.3.2
